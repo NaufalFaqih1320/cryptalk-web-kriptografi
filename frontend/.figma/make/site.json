@@ -1,0 +1,10 @@
+{
+  "description": "A glassmorphism-styled frontend that gives users an intuitive interface for accessing and managing backend services.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

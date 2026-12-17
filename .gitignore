@@ -1,0 +1,58 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# USB credentials / private keys
+usb-token.json
+*.pem
+*.key
+
+# Local uploads and temporary files
+uploads/
+temp/
+tmp/
